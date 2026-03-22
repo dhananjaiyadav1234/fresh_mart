@@ -147,10 +147,8 @@ export default function ShopPage() {
               <div className="flex items-center gap-3">
                 {/* Mobile Filter */}
                 <Sheet>
-                  <SheetTrigger asChild className="lg:hidden">
-                    <button className="flex items-center gap-2 px-4 py-2.5 bg-white rounded-xl border border-gray-200 text-sm font-medium hover:border-[#1a6b3c] transition-colors">
-                      <Filter className="w-4 h-4" /> Filters
-                    </button>
+                  <SheetTrigger className="lg:hidden flex items-center gap-2 px-4 py-2.5 bg-white rounded-xl border border-gray-200 text-sm font-medium hover:border-[#1a6b3c] transition-colors">
+                    <Filter className="w-4 h-4" /> Filters
                   </SheetTrigger>
                   <SheetContent side="left" className="w-80 bg-white p-6">
                     <h2 className="font-display font-bold text-xl mb-6">Filters</h2>
